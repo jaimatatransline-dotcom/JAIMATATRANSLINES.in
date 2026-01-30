@@ -1,4 +1,5 @@
-# JAIMATATRANSLINES.in
+# JAIMATATRANSLINES.in 
+google-site-verification=8-oYJigEMklydrY_MyHFNiSv3-F4jZLps6b79oSvlVo
 TRANSPORT SERVICES IN ALL OVER INDIA FROM CHANDIGARH 
 <!DOCTYPE html>
 <html lang="en">
